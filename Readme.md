@@ -1,6 +1,7 @@
 ## INTRODUCTION
 
 This project is inspired by "OneLoneCoder" on Youtube
+
 url:"https://youtu.be/xW8skO7MFYw"
 
 This project was done to satisfy my curiosity about the principles applied by early game engines to render scenes aswell as an introductory project on C++ fundamentals.
@@ -11,6 +12,7 @@ The renderer uses the same principle applied in games such as Wolfenstein to ren
 ## HOW TO RUN
 
 *THIS PROJECT ONLY WORKS ON WINDOWS OS*
+
 This project uses the Windows API to access the screenbuffer to display the scene. 
 
 Terminal settings:
