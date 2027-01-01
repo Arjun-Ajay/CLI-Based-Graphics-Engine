@@ -11,19 +11,25 @@ The renderer uses the same principle applied in games such as Wolfenstein to ren
 
 ## HOW TO RUN
 
-*THIS PROJECT ONLY WORKS ON WINDOWS OS*
-
+*THIS PROJECT ONLY WORKS ON WINDOWS OS* \
 This project uses the Windows API to access the screenbuffer to display the scene. 
 
 Terminal settings:
 
     Window Width : 120
     Window Height: 40
-    Font: Lucida Console
+    
+    <img width="172" height="75" alt="image" src="https://github.com/user-attachments/assets/4c4a7dab-5d7c-4890-8738-6c4879f81792" />
 
+    Font         : Lucida Console
+
+    <img width="191" height="122" alt="image" src="https://github.com/user-attachments/assets/4c244caa-15fa-4b93-b245-9483f18153bd" />
+
+    Font size    : 14
     The suggested font is what worked best for me but feel free to experiment with other fonts
 
 To run this project yourself:
+
     1. Ensure that the terminal settings have been set
     2. Download the main.cpp file
     3. Compile the C++ file
