@@ -18,13 +18,7 @@ Terminal settings:
 
     Window Width : 120
     Window Height: 40
-    
-    <img width="172" height="75" alt="image" src="https://github.com/user-attachments/assets/4c4a7dab-5d7c-4890-8738-6c4879f81792" />
-
     Font         : Lucida Console
-
-    <img width="191" height="122" alt="image" src="https://github.com/user-attachments/assets/4c244caa-15fa-4b93-b245-9483f18153bd" />
-
     Font size    : 14
     The suggested font is what worked best for me but feel free to experiment with other fonts
 
